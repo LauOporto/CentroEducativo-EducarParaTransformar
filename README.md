@@ -1,46 +1,48 @@
-<div align="center">
-
-# 🎓 Educar para Transformar
-
-### Plataforma de gestión educativa integral: sitio institucional, campus virtual y app para familias
+# Educar para Transformar
 
 Una sola plataforma para que la escuela, los docentes, los alumnos y las familias trabajen conectados:
 calificaciones, asistencia, servicios, facturación y pagos, todo en un mismo lugar.
 
-[![Demo en vivo](https://img.shields.io/badge/Demo-en%20vivo-1F6FEB?style=for-the-badge&logo=render&logoColor=white)](https://educar-para-transformar-iffe.onrender.com)
-[![Descargar APK](https://img.shields.io/badge/Android-Descargar%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://expo.dev/accounts/lauoporto/projects/educar-para-transformar/builds/41e607c9-e712-48f6-a16c-fdd53da8aaed)
-[![Probar en iOS](https://img.shields.io/badge/iOS-Probar%20en%20simulador-000000?style=for-the-badge&logo=apple&logoColor=white)](#-probar-la-app-en-ios)
+> [!NOTE]
+> Trabajo práctico integrador de **Metodología de Sistemas II**, en la Tecnicatura Universitaria en Programación
+> de la UTN Facultad Regional Resistencia. Lo desarrolló el equipo FLCODE a lo largo de la cursada 2026.
 
-![Node.js](https://img.shields.io/badge/Node.js-22-339933?logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
-![Expo](https://img.shields.io/badge/Expo-SDK%2058-000020?logo=expo&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16+-4169E1?logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-6-2D3748?logo=prisma&logoColor=white)
-![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+**[Abrir la demo](https://educar-para-transformar-iffe.onrender.com)** | **[Descargar la app para Android](https://expo.dev/accounts/lauoporto/projects/educar-para-transformar/builds/41e607c9-e712-48f6-a16c-fdd53da8aaed)** | **[Probar en iPhone](#probar-la-app-en-ios)**
 
-</div>
+<sub>La demo corre en el plan gratuito de Render: si estuvo inactiva, la primera carga tarda unos 50 segundos en despertar.</sub>
 
----
+## La app funcionando
 
-## 📑 Contenido
+Capturas de la demo publicada en Render, tomadas el 14 de diciembre de 2026 con los
+[usuarios de prueba](#usuarios-de-prueba).
 
-- [Sobre el proyecto](#-sobre-el-proyecto)
-- [Funcionalidades](#-funcionalidades)
-- [Tecnologías](#-tecnologías)
-- [Arquitectura](#-arquitectura)
-- [Instalar la app en Android (APK)](#-instalar-la-app-en-android-apk)
-- [Probar la app en iOS](#-probar-la-app-en-ios)
-- [Ejecutar el proyecto localmente](#-ejecutar-el-proyecto-localmente)
-- [Usuarios de prueba](#-usuarios-de-prueba)
-- [Calidad y testing](#-calidad-y-testing)
-- [Estructura del repositorio](#-estructura-del-repositorio)
-- [Despliegue](#-despliegue)
-- [Equipo](#-equipo)
+| Sitio institucional | Familia: boletín de su hija, con promedio y estado por materia |
+|---|---|
+| ![Página de inicio del sitio de la escuela, con el isologo y el botón Solicitar inscripción](docs/img/app-sitio.png) | ![Portal de la familia con el boletín por trimestre, promedio general y materias aprobadas](docs/img/app-familia.png) |
+| **Alumno: boletín de calificaciones** | **Docente: carga de calificaciones y últimas notas** |
+| ![Portal del alumno con su boletín de calificaciones por materia e instancia](docs/img/app-alumno.png) | ![Portal docente con el formulario de carga de notas y la lista de últimas notas asentadas](docs/img/app-docente.png) |
 
 ---
 
-## 🏫 Sobre el proyecto
+## Contenido
+
+- [La app funcionando](#la-app-funcionando)
+- [Sobre el proyecto](#sobre-el-proyecto)
+- [Funcionalidades](#funcionalidades)
+- [Tecnologías](#tecnologías)
+- [Arquitectura](#arquitectura)
+- [Instalar la app en Android (APK)](#instalar-la-app-en-android-apk)
+- [Probar la app en iOS](#probar-la-app-en-ios)
+- [Ejecutar el proyecto localmente](#ejecutar-el-proyecto-localmente)
+- [Usuarios de prueba](#usuarios-de-prueba)
+- [Calidad y testing](#calidad-y-testing)
+- [Estructura del repositorio](#estructura-del-repositorio)
+- [Despliegue](#despliegue)
+- [Equipo](#equipo)
+
+---
+
+## Sobre el proyecto
 
 **Educar para Transformar** es una plataforma pensada para un instituto educativo con nivel **Inicial, Primaria y Secundaria**, que necesita digitalizar su gestión diaria sin perder la cercanía con las familias.
 
@@ -56,7 +58,7 @@ Reúne tres productos que comparten una única API y una única base de datos:
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 <details open>
 <summary><b>🌐 Sitio institucional</b></summary>
@@ -111,7 +113,7 @@ Reúne tres productos que comparten una única API y una única base de datos:
 
 </details>
 
-### 💳 Ciclo de facturación
+### Ciclo de facturación
 
 Las inscripciones no se cobran al momento: se suman a la factura mensual siguiente. Así funciona el circuito completo:
 
@@ -138,7 +140,7 @@ sequenceDiagram
 
 ---
 
-## 🧰 Tecnologías
+## Tecnologías
 
 | Capa | Tecnologías |
 |---|---|
@@ -153,7 +155,7 @@ sequenceDiagram
 
 ---
 
-## 🏗️ Arquitectura
+## Arquitectura
 
 ### Vista general
 
@@ -219,7 +221,7 @@ Cada patrón se aplicó donde había una variación real que convenía aislar:
 
 ---
 
-## 📲 Instalar la app en Android (APK)
+## Instalar la app en Android (APK)
 
 La app para familias se instala directamente desde un archivo `.apk`, sin pasar por Google Play.
 
@@ -251,7 +253,7 @@ Tocá **Instalar**. Si **Google Play Protect** muestra un aviso, elegí **Más d
 
 **5. Abrí la app e iniciá sesión**
 
-Buscá **Educar para Transformar** en tu menú de aplicaciones e ingresá con tu usuario y contraseña de padre o tutor. Para probarla, podés usar la [cuenta de demostración](#-usuarios-de-prueba).
+Buscá **Educar para Transformar** en tu menú de aplicaciones e ingresá con tu usuario y contraseña de padre o tutor. Para probarla, podés usar la [cuenta de demostración](#usuarios-de-prueba).
 
 > ⏳ **El primer ingreso puede tardar hasta un minuto**: el servidor de demostración se "duerme" cuando no hay uso. La app lo avisa con una franja que dice *"Despertando el servidor…"*.
 
@@ -282,7 +284,7 @@ npm run build:apk       # al terminar, EAS entrega el link y el QR de descarga
 
 ---
 
-## 🍏 Probar la app en iOS
+## Probar la app en iOS
 
 La app es multiplataforma: el mismo código corre en iPhone y usa **la misma API y los mismos datos** que la versión de Android y la web. Una transferencia cargada desde iOS aparece al instante en el campus y en Android.
 
@@ -312,7 +314,7 @@ Elegí un modelo de iPhone y tocá **Tap to play**. La app arranca en el navegad
 
 **4. Iniciá sesión**
 
-Usá la [cuenta de demostración](#-usuarios-de-prueba) `pbarrabino` / `123456`. El primer ingreso puede tardar hasta un minuto mientras se despierta el servidor.
+Usá la [cuenta de demostración](#usuarios-de-prueba) `pbarrabino` / `123456`. El primer ingreso puede tardar hasta un minuto mientras se despierta el servidor.
 
 > 📷 **El simulador no tiene cámara.** Para cargar una transferencia, usá **"Elegir de la galería"** (el simulador trae fotos de ejemplo) o **"Elegir PDF"**, en lugar de **"Sacar foto"**.
 
@@ -361,7 +363,7 @@ Al terminar, EAS entrega el link del `.tar.gz`. Sirve para Appetize.io o para el
 
 ---
 
-## 💻 Ejecutar el proyecto localmente
+## Ejecutar el proyecto localmente
 
 ### Requisitos previos
 
@@ -457,7 +459,7 @@ Este comando levanta el backend y la web en paralelo, con recarga automática.
 | ⚙️ API | http://localhost:4000/api |
 | ❤️ Health check | http://localhost:4000/health |
 
-Ingresá con cualquiera de los [usuarios de prueba](#-usuarios-de-prueba). 🎉
+Ingresá con cualquiera de los [usuarios de prueba](#usuarios-de-prueba). 🎉
 
 <details>
 <summary><b>Alternativa: un solo proceso, igual que en producción</b></summary>
@@ -513,7 +515,7 @@ pnpm lint                             # ESLint en todo el monorepo
 
 ---
 
-## 👥 Usuarios de prueba
+## Usuarios de prueba
 
 Todos los usuarios de los datos de ejemplo tienen la contraseña **`123456`**. El login acepta usuario o email.
 
@@ -534,7 +536,7 @@ Todos los usuarios de los datos de ejemplo tienen la contraseña **`123456`**. E
 
 ---
 
-## ✅ Calidad y testing
+## Calidad y testing
 
 | Tipo | Herramienta | Comando |
 |---|---|---|
@@ -549,7 +551,7 @@ Todos los usuarios de los datos de ejemplo tienen la contraseña **`123456`**. E
 
 ---
 
-## 📁 Estructura del repositorio
+## Estructura del repositorio
 
 ```
 .
@@ -568,6 +570,7 @@ Todos los usuarios de los datos de ejemplo tienen la contraseña **`123456`**. E
 │       ├── app/             pantallas (expo-router)
 │       ├── pagos/           estado de cuenta, comprobantes y transferencias
 │       └── lib/             cliente HTTP y sesión
+├── docs/planificacion/      planes por módulo y checklist de requerimientos
 ├── scripts/                 E2E y métricas del repositorio
 ├── .github/workflows/       CI y jobs diarios
 ├── render.yaml              infraestructura como código (Render)
@@ -576,7 +579,7 @@ Todos los usuarios de los datos de ejemplo tienen la contraseña **`123456`**. E
 
 ---
 
-## 🚀 Despliegue
+## Despliegue
 
 | Componente | Plataforma | Detalle |
 |---|---|---|
@@ -592,7 +595,7 @@ La guía completa, con las variables de entorno de cada servicio, está en **[DE
 
 ---
 
-## 🤝 Equipo
+## Equipo
 
 Desarrollado por el equipo **FLCODE**:
 
